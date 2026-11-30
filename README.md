@@ -51,7 +51,7 @@ Cricket-Gear-Sports-Website/
 Atul
 
 LinkedIn: https://linkedin.com/in/your-profile
-GitHub: https://github.com/your-username
+GitHub: [https://github.com/atulrwt22-cpu/CG-Sports-website-UI-UX.git]
 📈 Future Improvements
 Product Detail Pages
 Shopping Cart UI
