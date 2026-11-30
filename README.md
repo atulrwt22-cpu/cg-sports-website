@@ -50,7 +50,7 @@ Cricket-Gear-Sports-Website/
 👨‍💻 Author
 Atul
 
-LinkedIn: https://linkedin.com/in/your-profile
+LinkedIn: [https://www.linkedin.com/in/atul-rawat-b7562a362]
 GitHub: [https://github.com/atulrwt22-cpu/CG-Sports-website-UI-UX.git]
 📈 Future Improvements
 Product Detail Pages
