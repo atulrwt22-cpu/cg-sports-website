@@ -1,5 +1,5 @@
-🏏 Cricket Gear Sports Website UI/UX Design
-A modern and responsive Cricket Gear Sports website UI/UX design created to provide users with an attractive and engaging online shopping experience for cricket equipment and accessories.
+🏏 Cricket Gear Sports Website 
+A modern and responsive Cricket Gear Sports website  created to provide users with an attractive and engaging online shopping experience for cricket equipment and accessories.
 
 🚀 Project Overview
 This project focuses on designing a visually appealing and user-friendly cricket e-commerce homepage. The design includes modern layouts, product showcases, promotional banners, and intuitive navigation to enhance the user experience.
