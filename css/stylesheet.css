@@ -844,8 +844,8 @@ h4 {
 }
 
 .sitemap-table td a:hover {
-    color: #e82919;
-    text-decoration: underline;
+    color: var(--green);
+    text-decoration: none;
 }
 
 .category-row td {
