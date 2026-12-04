@@ -49,7 +49,7 @@ Cricket-Gear-Sports-Website/
 ├── images/
 └── README.md
 👨‍💻 Author
-Atul
+Atul Rawat
 
 LinkedIn: [https://www.linkedin.com/in/atul-rawat-b7562a362]
 GitHub: [https://github.com/atulrwt22-cpu/CG-Sports-website-UI-UX.git]
