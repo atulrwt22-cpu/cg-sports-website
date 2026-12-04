@@ -152,6 +152,175 @@
 	text-decoration: none;
 
 }
+
+/* Champion Choice Slider */
+
+#productCarousel {
+    position: relative;
+}
+
+/* Navigation Buttons */
+
+.champion-control {
+    width: 45px;
+    height: 45px;
+    top: 45%;
+    bottom: auto;
+    transform: translateY(-50%);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    background: transparent;
+    border: none;
+}
+
+/* Left Button */
+
+#productCarousel .carousel-control-prev {
+    left: 5px;
+}
+
+/* Right Button */
+
+#productCarousel .carousel-control-next {
+    right: 5px;
+}
+
+/* Arrow Design */
+
+.champion-arrow {
+    width: 45px;
+    height: 45px;
+    background: var(--text);
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+    transition: all 0.3s ease;
+    opacity: 0.2;
+}
+
+/* OUR PRODUCTS Carousel */
+
+#ourProductsCarousel {
+    position: relative;
+}
+
+/* Navigation Buttons */
+
+.champion-control {
+    width: 45px;
+    height: 45px;
+    top: 45%;
+    bottom: auto;
+    transform: translateY(-50%);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    background: transparent;
+    border: none;
+}
+
+/* Left Button */
+
+#ourProductsCarousel .carousel-control-prev {
+    left: 5px;
+}
+
+/* Right Button */
+
+#ourProductsCarousel .carousel-control-next {
+    right: 5px;
+}
+
+/* Arrow Design */
+
+.champion-arrow {
+    width: 45px;
+    height: 45px;
+    background: var(--text);
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+    transition: all 0.3s ease;
+}
+
+/* Show Buttons on Hover */
+
+#ourProductsCarousel:hover .champion-control {
+    opacity: 0.85;
+    visibility: visible;
+}
+
+/* Hover Effect */
+
+#ourProductsCarousel .champion-arrow:hover {
+    background: var(--text);
+    transform: scale(1.1);
+}
+
+/* Responsive */
+
+@media (max-width: 767px) {
+
+    #ourProductsCarousel .champion-control {
+        width: 35px;
+        height: 35px;
+        opacity: 0.85;
+        visibility: visible;
+    }
+
+    #ourProductsCarousel .champion-arrow {
+        width: 35px;
+        height: 35px;
+        font-size: 18px;
+    }
+
+}
+
+/* Show Buttons on Hover */
+
+#productCarousel:hover .champion-control {
+    opacity: 0.85;
+    visibility: visible;
+}
+
+/* Arrow Hover Effect */
+
+.champion-arrow:hover {
+    background: var(--text);
+    transform: scale(1.1);
+    opacity: 1;
+}
+
+/* Mobile Devices */
+
+@media (max-width: 767px) {
+
+    .champion-control {
+        width: 35px;
+        height: 35px;
+    }
+
+    .champion-arrow {
+        width: 35px;
+        height: 35px;
+        font-size: 18px;
+    }
+
+    #productCarousel .carousel-control-prev {
+        left: 2px;
+    }
+
+    #productCarousel .carousel-control-next {
+        right: 2px;
+    }
+}
 /* --CHAMPION'S CHOICE Slider Ends Here-- */
 
 
